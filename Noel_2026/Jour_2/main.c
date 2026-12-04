@@ -90,7 +90,8 @@ int main(int argc, char *argv[])
 
     //--------------Part 2-----------------
     //Il faut compter le nombre de R, puis de V, B, G, Y et enfin O
-    //entre chaque lettre identique, on ajoute 6, quand on passe à la lettre suivante, on ajoute 5 et ainsi de suite
+    //entre chaque lettre identique, on ajoute 6, quand on passe à la lettre suivante,
+    // on ajoute 5 ou 4 s'il n'y en a pas et ainsi de suite
 
     //On compte le nombre de R
     tab1[0] = countLetter(tab, 'r');
